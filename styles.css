@@ -1,0 +1,59 @@
+body {
+    margin: 20px;
+    font-family: ;//Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.img{
+    width: 150px;
+    //border: 1px solid #d8cefe;
+    border-radius: 15px; 
+}
+
+.card{
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background: #123456;
+    border-radius: 10px;
+    border-bottom: 10px solid #87CEFA;
+
+    box-shadow: 8px 8px 30px rgba(0,0,0,0.6);
+
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+
+    animation: float 3s ease-in-out infinite;
+}
+
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 12px 12px 35px rgba(0,0,0,0.7);
+}
+
+
+@keyframes float {
+    0%   { transform: translateY(0px); box-shadow: 8px 8px 30px rgba(0,0,0,0.6); }
+    50%  { transform: translateY(-10px); box-shadow: 12px 12px 35px rgba(0,0,0,0.7); }
+    100% { transform: translateY(0px); box-shadow: 8px 8px 30px rgba(0,0,0,0.6); }
+} 
+
+.dotted{
+    border: 1px dotted blue;
+}
+
+@font-face {
+  font-family: 'MyFont';
+  src: url('./fonts/MyFont.ttf') format('ttf');
+}
+
+.txt {
+  font-family: 'MyFont';
+  font-size: 16x;
+  margin-left: 11px;
+}
